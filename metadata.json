@@ -1,0 +1,6 @@
+{
+  "name": "Home Nexus",
+  "description": "Home Nexus – Family Life Manager: Pusat kendali rumah tangga offline-first untuk manajemen rumah, stok & belanja, tumbuh kembang anak, keuangan, tabungan, cicilan, kalender, pengingat, catatan, timeline, kebiasaan, dan laporan keluarga.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
